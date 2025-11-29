@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--app/src/main/res/values/styles.xml-->
+<resources>
+    <style name="KeyBase">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:background">@drawable/bg_key</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:layout_columnWeight">1</item>
+    </style>
+
+    <style name="Key" parent="KeyBase"/>
+
+    <style name="KeyAlt" parent="KeyBase">
+        <item name="android:background">@drawable/bg_key_alt</item>
+        <item name="android:textColor">@color/accent</item>
+    </style>
+
+    <style name="KeyOp" parent="KeyBase">
+        <item name="android:background">@drawable/bg_op</item>
+    </style>
+
+    <style name="KeyEq" parent="KeyBase">
+        <item name="android:background">@drawable/bg_eq</item>
+    </style>
+
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--    app/src/main/res/values/colors.xml-->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="errorRed">#B00020</color>
+    <color name="primary">#1565C0</color>
+
+    <color name="bg">#111318</color>
+    <color name="panel">#1A1C23</color>
+    <color name="key">#23252E</color>
+    <color name="key_alt">#2B2E38</color>
+    <color name="op">#333745</color>
+    <color name="eq">#E57373</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_dim">#9AA0A6</color>
+    <color name="accent">#8AB4F8</color>
+
+</resources>
